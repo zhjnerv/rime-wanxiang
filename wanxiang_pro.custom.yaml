@@ -38,6 +38,11 @@ patch:
   # 【自定义】独立标点转换，不随更新覆盖
   "engine/processors/@before 0": lua_processor@*custom_en_punct
 
+  # 自然码编码 uijmio 在候选列表插入 Unix 秒；默认第 2 位，保留“时间戳”为首选
+  "engine/filters/+":
+    - lua_filter@*unix_second
+  unix_second/position: 2
+
   # 导入根目录下名称为 userzhj.dict.yaml 的自定义固定词典
   translator/packs/+:
     - userzhj
