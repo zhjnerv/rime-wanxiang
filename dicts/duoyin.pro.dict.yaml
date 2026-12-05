@@ -29,6 +29,7 @@ sort: by_weight
 在调	zài;ta,ut diào;yv	203
 两相	liǎng;ad xiàng;mo	543
 卡紧	kǎ;bx,ub jǐn;sy	35
+小曲	xiǎo;ad qū;aa,oa	37
 转一转	zhuǎn;iv yì;aa zhuǎn;iv	39
 倒数	dào;rd shù;wl	1010
 省得	xǐng;ou de;xc	100
@@ -148,6 +149,9 @@ sort: by_weight
 一本	yī;aa běn;aa,ma	5395
 一线	yí;aa xiàn;sj	183
 一级	yī;aa jí;sj	6576
+大觉	dà;ad jué;dj,jb	20
+都试	dū;ev shì;yu	16
+长于	cháng;pd yú;aa	600
 一级伤残	yī;aa jí;sj shāng;rl cán;dj	516
 普通话一级	pǔ;ob,bo tōng;zy huà;yu yī;aa jí;sj	1
 一级字表	yī;aa jí;sj zì;bz biǎo;fy	32
@@ -205,7 +209,7 @@ sort: by_weight
 炸出来了	zhá;hv chū;ck,aa lái;am,wb le;aa,vu	583
 香炸	xiāng;ho zhá;hv	776
 还上	huán;zb shàng;aa,ba	3527
-重重	zhòng;pa,ql zhòng;pa,ql	3624
+重重	zhòng;pa,ql zhòng;pa,ql	160
 还得了	huán;zb de;xc liǎo;aa,vu	556
 尽量	jìn;id liàng;ol	355
 背上	bēi;ob shàng;aa,ba	5496
@@ -249,29 +253,132 @@ sort: by_weight
 他卡在	tā;ry kǎ;bx,ub zài;ta,ut	344
 我卡在	wǒ;pd,pp kǎ;bx,ub zài;ta,ut	444
 还不还	huán;zb bù;ad,ax huán;zb	331
-忒过瘾	tēi;xy,yx guò;zc yǐn;by	80
-忒好吃	tēi;xy,yx hǎo;nz chī;kq	140
-忒好看	tēi;xy,yx hǎo;nz kàn;ou,uo	60
-忒好了	tēi;xy,yx hǎo;nz le;aa,vu	130
-忒看的	tēi;xy,yx kàn;ou,uo de;bu	90
-忒可爱	tēi;xy,yx kě;dk ài;vy	110
-忒快了	tēi;xy,yx kuài;xd,xg le;aa,vu	150
-忒冷了	tēi;xy,yx lěng;dl le;aa,vu	90
-忒麻烦	tēi;xy,yx má;gl fán;hy	100
-忒慢了	tēi;xy,yx màn;xm le;aa,vu	80
-忒美了	tēi;xy,yx měi;dy,yd le;aa,vu	90
-忒难看	tēi;xy,yx nán;yv kàn;ou,uo	90
-忒牛逼	tēi;xy,yx niú;pa bī;zf,zt	90
-忒便宜	tēi;xy,yx pián;rg yi;bq	70
-忒强了	tēi;xy,yx qiáng;gs le;aa,vu	90
-忒少了	tēi;xy,yx shǎo;xp le;aa,vu	180
-忒甜了	tēi;xy,yx tián;ug le;aa,vu	40
+也忒	yě;gg tuī;xy,yx	50
+忒厚	tuī;xy,yx hòu;iz	3
+忒多	tuī;xy,yx duō;xx	47
+忒大	tuī;xy,yx dà;ad	44
+忒好	tuī;xy,yx hǎo;nz	25
+忒小	tuī;xy,yx xiǎo;ad	6
+忒少	tuī;xy,yx shǎo;xp	9
+忒快	tuī;xy,yx kuài;xd,xg	13
+忒慢	tuī;xy,yx màn;xm	13
+忒热	tuī;xy,yx rè;hv	3
+忒贵	tuī;xy,yx guì;ba,vb	28
+忒长	tuī;xy,yx cháng;pd	6
+忒高	tuī;xy,yx gāo;wk	13
+也忒多	yě;gg tuī;xy,yx duō;xx	50
+也忒好	yě;gg tuī;xy,yx hǎo;nz	50
+也忒贵	yě;gg tuī;xy,yx guì;ba,vb	50
+人忒多	rén;pd tuī;xy,yx duō;xx	50
+你也忒	nǐ;re yě;gg tuī;xy,yx	50
+忒便宜	tuī;xy,yx pián;rg yi;bq	374
+忒冷了	tuī;xy,yx lěng;dl le;aa,vu	284
+忒可爱	tuī;xy,yx kě;dk ài;vy	369
+忒吓人	tuī;xy,yx xià;kx rén;pd	338
+忒喜欢	tuī;xy,yx xǐ;uk huan;qy,yq	356
 忒喜欢	tēi;xy,yx xǐ;uk huān;qy,yq	110
-忒吓人	tēi;xy,yx xià;kx rén;pd	100
-忒小了	tēi;xy,yx xiǎo;ad le;aa,vu	150
-忒有才	tēi;xy,yx yǒu;ou,uo cái;ap	100
-忒早了	tēi;xy,yx zǎo;ou le;aa,vu	70
+忒多了	tuī;xy,yx duō;xx le;aa,vu	25
+忒大了	tuī;xy,yx dà;ad le;aa,vu	50
+忒好了	tuī;xy,yx hǎo;nz le;aa,vu	391
+忒好吃	tuī;xy,yx hǎo;nz chī;kq	436
+忒好看	tuī;xy,yx hǎo;nz kàn;ou,uo	239
+忒小了	tuī;xy,yx xiǎo;ad le;aa,vu	6
+忒少了	tuī;xy,yx shǎo;xp le;aa,vu	429
+忒差了	tuī;xy,yx chà;yg le;aa,vu	50
+忒强了	tuī;xy,yx qiáng;gs le;aa,vu	6
+忒快了	tuī;xy,yx kuài;xd,xg le;aa,vu	500
+忒恶心	tuī;xy,yx ě;xy xīn;dd	50
+忒慢了	tuī;xy,yx màn;xm le;aa,vu	472
+忒早了	tuī;xy,yx zǎo;ou le;aa,vu	288
+忒有才	tuī;xy,yx yǒu;ou,uo cái;ap	306
+忒牛逼	tuī;xy,yx niú;pa bī;zf,zt	261
+忒甜了	tuī;xy,yx tián;ug le;aa,vu	396
+忒看的	tuī;xy,yx kàn;ou,uo de;bu	90
+忒美了	tuī;xy,yx měi;dy,yd le;aa,vu	266
+忒贵了	tuī;xy,yx guì;ba,vb le;aa,vu	31
+忒过瘾	tuī;xy,yx guò;zc yǐn;by	266
+忒长了	tuī;xy,yx cháng;pd le;aa,vu	60
+忒长了	tuī;xy,yx zhǎng;pd le;aa,vu	297
 忒长了	tēi;xy,yx zhǎng;pd le;aa,vu	60
+忒难看	tuī;xy,yx nán;yv kàn;ou,uo	297
+忒高了	tuī;xy,yx gāo;wk le;aa,vu	9
+忒麻烦	tuī;xy,yx má;gl fan;hy	346
+忒麻烦	tēi;xy,yx má;gl fán;hy	100
+这也忒	zhè;zw yě;gg tuī;xy,yx	300
+这也忒	zhèi;zw yě;gg tēi;xy,yx	300
+你忒厉害	nǐ;re tuī;xy,yx lì;iw hai;bk	4
+你忒可爱	nǐ;re tuī;xy,yx kě;dk ài;vy	50
+你忒有才	nǐ;re tuī;xy,yx yǒu;ou,uo cái;ap	50
+忒不听话	tuī;xy,yx bù;ad,ax tīng;kj huà;yu	5
+忒不喜欢	tuī;xy,yx bù;ad,ax xǐ;uk huan;qy,yq	1
+忒不喜欢	tēi;xy,yx bù;ad,ax xǐ;uk huān;qy,yq	1
+忒不好看	tuī;xy,yx bù;ad,ax hǎo;nz kàn;ou,uo	3
+忒不好走	tuī;xy,yx bù;ad,ax hǎo;nz zǒu;tv	60
+忒不容易	tuī;xy,yx bù;ad,ax róng;bg yì;ow	11
+忒不方便	tuī;xy,yx bù;ad,ax fāng;dw biàn;rg	11
+忒不是人	tuī;xy,yx bú;ad,ax shì;op,ov rén;pd	32
+忒不给力	tuī;xy,yx bù;ad,ax gěi;sh lì;gp	11
+忒不要脸	tuī;xy,yx bú;ad,ax yào;xn liǎn;oa,oq	14
+忒不讲究	tuī;xy,yx bù;ad,ax jiǎng;yj jiu;xj,bj	13
+忒不靠谱	tuī;xy,yx bú;ad,ax kào;fg,nf pǔ;yp	24
+忒丑了吧	tuī;xy,yx chǒu;aa le;aa,vu ba;kb	142
+忒他妈的	tuī;xy,yx tā;ry mā;nm de;bu	99
+忒会说话	tuī;xy,yx huì;ry shuō;yd huà;yu	50
+忒便宜了	tuī;xy,yx pián;rg yi;bq le;aa,vu	328
+忒冷了吧	tuī;xy,yx lěng;dl le;aa,vu ba;kb	50
+忒厉害了	tuī;xy,yx lì;iw hai;bk le;aa,vu	297
+忒厚了吧	tuī;xy,yx hòu;iz le;aa,vu ba;kb	115
+忒坏了吧	tuī;xy,yx huài;tb le;aa,vu ba;kb	43
+忒多了吧	tuī;xy,yx duō;xx le;aa,vu ba;kb	295
+忒大了吧	tuī;xy,yx dà;ad le;aa,vu ba;kb	23
+忒好了吧	tuī;xy,yx hǎo;nz le;aa,vu ba;kb	234
+忒宽了吧	tuī;xy,yx kuān;bj,jb le;aa,vu ba;kb	45
+忒对不起	tuī;xy,yx duì;cy,yc bù;ad,ax qǐ;zj	128
+忒小了吧	tuī;xy,yx xiǎo;ad le;aa,vu ba;kb	284
+忒少了吧	tuī;xy,yx shǎo;xp le;aa,vu ba;kb	252
+忒弱了吧	tuī;xy,yx ruò;gd le;aa,vu ba;kb	45
+忒强了吧	tuī;xy,yx qiáng;gs le;aa,vu ba;kb	4
+忒懒了吧	tuī;xy,yx lǎn;xl le;aa,vu ba;kb	45
+忒折腾人	tuī;xy,yx zhē;fj teng;om rén;pd	50
+忒新了吧	tuī;xy,yx xīn;jq le;aa,vu ba;kb	45
+忒旧了吧	tuī;xy,yx jiù;ao le;aa,vu ba;kb	45
+忒有意思	tuī;xy,yx yǒu;ou,uo yì;xy,lx sī;xt,tx	171
+忒没出息	tuī;xy,yx méi;du chū;ck,aa xi;xz,zx	1
+忒没出息	tēi;xy,yx méi;du chū;ck,aa xī;xz,zx	1
+忒没意思	tuī;xy,yx méi;du yì;xy,lx sī;xt,tx	11
+忒浅了吧	tuī;xy,yx qiǎn;dj le;aa,vu ba;kb	50
+忒浪漫了	tuī;xy,yx làng;dl màn;dm le;aa,vu	130
+忒深了吧	tuī;xy,yx shēn;dm le;aa,vu ba;kb	4
+忒甜了吧	tuī;xy,yx tián;ug le;aa,vu ba;kb	50
+忒白了吧	tuī;xy,yx bái;pa,po le;aa,vu ba;kb	45
+忒短了吧	tuī;xy,yx duǎn;ud le;aa,vu ba;kb	115
+忒矮了吧	tuī;xy,yx ǎi;uw le;aa,vu ba;kb	43
+忒硬了吧	tuī;xy,yx yìng;ug le;aa,vu ba;kb	2
+忒窄了吧	tuī;xy,yx zhǎi;xv,bv le;aa,vu ba;kb	4
+忒红了吧	tuī;xy,yx hóng;sg le;aa,vu ba;kb	4
+忒绿了吧	tuī;xy,yx lǜ;sl le;aa,vu ba;kb	45
+忒美了吧	tuī;xy,yx měi;dy,yd le;aa,vu ba;kb	50
+忒能折腾	tuī;xy,yx néng;sb zhē;fj teng;om	50
+忒脏了吧	tuī;xy,yx zāng;ov le;aa,vu ba;kb	60
+忒苦了吧	tuī;xy,yx kǔ;cg le;aa,vu ba;kb	45
+忒蓝了吧	tuī;xy,yx lán;cj le;aa,vu ba;kb	38
+忒薄了吧	tuī;xy,yx báo;cc,cp le;aa,vu ba;kb	99
+忒贱了吧	tuī;xy,yx jiàn;bj le;aa,vu ba;kb	4
+忒贵了吧	tuī;xy,yx guì;ba,vb le;aa,vu ba;kb	250
+忒软了吧	tuī;xy,yx ruǎn;iq le;aa,vu ba;kb	4
+忒轻了吧	tuī;xy,yx qīng;ig le;aa,vu ba;kb	45
+忒近了吧	tuī;xy,yx jìn;zj le;aa,vu ba;kb	50
+忒远了吧	tuī;xy,yx yuǎn;zy le;aa,vu ba;kb	130
+忒重了吧	tuī;xy,yx zhòng;pa,ql le;aa,vu ba;kb	4
+忒长了吧	tuī;xy,yx cháng;pd le;aa,vu ba;kb	60
+忒长了吧	tēi;xy,yx zhǎng;pd le;aa,vu ba;kb	60
+忒高了吧	tuī;xy,yx gāo;wk le;aa,vu ba;kb	1
+忒黄了吧	tuī;xy,yx huáng;ad,cb le;aa,vu ba;kb	60
+忒黑了吧	tuī;xy,yx hēi;ad,ha le;aa,vu ba;kb	60
+忒黑了点	tuī;xy,yx hēi;ad,ha le;aa,vu diǎn;hv	7
+我忒喜欢	wǒ;pd,pp tuī;xy,yx xǐ;uk huan;qy,yq	99
+我忒无聊	wǒ;pd,pp tuī;xy,yx wú;ag,ay liáo;em	4
+陷得忒深	xiàn;ej,ex dé;xc tuī;xy,yx shēn;dm	45
 没落到	méi;du luò;cl dào;dv	220
 没落地	mò;du luò;cl de;ty	310
 血债血还	xuè;pa,pm zhài;rz xiě;pa,pm huán;zb	71
@@ -281,69 +388,6 @@ sort: by_weight
 卡在哪里	qiǎ;bx,ub zài;ta,ut nǎ;kn lǐ;aa,tt	32
 就卡在那里了	jiù;yj qiǎ;bx,ub zài;ta,ut nà;el,ef lǐ;aa,tt le;aa,vu	1
 碍着您了	ài;uc zháo;yo nín;xn le;aa,vu	4
-忒矮了吧	tēi;xy,yx ǎi;uw le;aa,vu ba;kb	43
-忒白了吧	tēi;xy,yx bái;pa,po le;aa,vu ba;kb	60
-忒薄了吧	tēi;xy,yx báo;cc,cp le;aa,vu ba;kb	60
-忒不方便	tēi;xy,yx bù;ad,ax fāng;dw biàn;rg	11
-忒不给力	tēi;xy,yx bù;ad,ax gěi;sh lì;gp	11
-忒不好看	tēi;xy,yx bù;ad,ax hǎo;nz kàn;ou,uo	3
-忒不好走	tēi;xy,yx bù;ad,ax hǎo;nz zǒu;tv	60
-忒不讲究	tēi;xy,yx bù;ad,ax jiǎng;yj jiu;xj,bj	13
-忒不靠谱	tēi;xy,yx bú;ad,ax kào;fg,nf pǔ;yp	24
-忒不容易	tēi;xy,yx bù;ad,ax róng;bg yì;ow	11
-忒不是人	tēi;xy,yx bú;ad,ax shì;op,ov rén;pd	32
-忒不听话	tēi;xy,yx bù;ad,ax tīng;kj huà;yu	5
-忒不喜欢	tēi;xy,yx bù;ad,ax xǐ;uk huān;qy,yq	1
-忒不要脸	tēi;xy,yx bú;ad,ax yào;xn liǎn;oa,oq	14
-忒丑了吧	tēi;xy,yx chǒu;aa le;aa,vu ba;kb	142
-忒长了吧	tēi;xy,yx cháng;pd le;aa,vu ba;kb	60
-忒大了吧	tēi;xy,yx dà;ad le;aa,vu ba;kb	23
-忒短了吧	tēi;xy,yx duǎn;ud le;aa,vu ba;kb	115
-忒对不起	tēi;xy,yx duì;cy,yc bù;ad,ax qǐ;zj	128
-忒多了吧	tēi;xy,yx duō;xx le;aa,vu ba;kb	295
-忒高了吧	tēi;xy,yx gāo;wk le;aa,vu ba;kb	1
-忒贵了吧	tēi;xy,yx guì;ba,vb le;aa,vu ba;kb	250
-忒好了吧	tēi;xy,yx hǎo;nz le;aa,vu ba;kb	60
-忒黑了吧	tēi;xy,yx hēi;ad,ha le;aa,vu ba;kb	60
-忒黑了点	tēi;xy,yx hēi;ad,ha le;aa,vu diǎn;hv	7
-忒红了吧	tēi;xy,yx hóng;sg le;aa,vu ba;kb	60
-忒厚了吧	tēi;xy,yx hòu;iz le;aa,vu ba;kb	115
-忒坏了吧	tēi;xy,yx huài;tb le;aa,vu ba;kb	43
-忒黄了吧	tēi;xy,yx huáng;ad,cb le;aa,vu ba;kb	60
-忒贱了吧	tēi;xy,yx jiàn;bj le;aa,vu ba;kb	60
-忒近了吧	tēi;xy,yx jìn;zj le;aa,vu ba;kb	41
-忒旧了吧	tēi;xy,yx jiù;ao le;aa,vu ba;kb	60
-忒苦了吧	tēi;xy,yx kǔ;cg le;aa,vu ba;kb	60
-忒宽了吧	tēi;xy,yx kuān;bj,jb le;aa,vu ba;kb	60
-忒懒了吧	tēi;xy,yx lǎn;xl le;aa,vu ba;kb	60
-忒蓝了吧	tēi;xy,yx lán;cj le;aa,vu ba;kb	60
-忒浪漫了	tēi;xy,yx làng;dl màn;dm le;aa,vu	10
-忒冷了吧	tēi;xy,yx lěng;dl le;aa,vu ba;kb	60
-忒厉害了	tēi;xy,yx lì;iw hai;bk le;aa,vu	18
-忒绿了吧	tēi;xy,yx lǜ;sl le;aa,vu ba;kb	60
-忒没出息	tēi;xy,yx méi;du chū;ck,aa xī;xz,zx	1
-忒美了吧	tēi;xy,yx měi;dy,yd le;aa,vu ba;kb	60
-忒没意思	tēi;xy,yx méi;du yì;xy,lx sī;xt,tx	11
-忒木勒哥	tēi;xy,yx mù;ad lè;lg,gl gē;kk	6
-忒便宜了	tēi;xy,yx pián;rg yi;bq le;aa,vu	64
-忒浅了吧	tēi;xy,yx qiǎn;dj le;aa,vu ba;kb	60
-忒强了吧	tēi;xy,yx qiáng;gs le;aa,vu ba;kb	60
-忒轻了吧	tēi;xy,yx qīng;ig le;aa,vu ba;kb	60
-忒软了吧	tēi;xy,yx ruǎn;iq le;aa,vu ba;kb	60
-忒弱了吧	tēi;xy,yx ruò;gd le;aa,vu ba;kb	60
-忒少了吧	tēi;xy,yx shǎo;xp le;aa,vu ba;kb	60
-忒深了吧	tēi;xy,yx shēn;dm le;aa,vu ba;kb	60
-忒他妈的	tēi;xy,yx tā;ry mā;nm de;bu	5
-忒甜了吧	tēi;xy,yx tián;ug le;aa,vu ba;kb	60
-忒小了吧	tēi;xy,yx xiǎo;ad le;aa,vu ba;kb	60
-忒新了吧	tēi;xy,yx xīn;jq le;aa,vu ba;kb	60
-忒硬了吧	tēi;xy,yx yìng;ug le;aa,vu ba;kb	2
-忒有意思	tēi;xy,yx yǒu;ou,uo yì;xy,lx sī;xt,tx	12
-忒远了吧	tēi;xy,yx yuǎn;zy le;aa,vu ba;kb	60
-忒脏了吧	tēi;xy,yx zāng;ov le;aa,vu ba;kb	60
-忒窄了吧	tēi;xy,yx zhǎi;xv,bv le;aa,vu ba;kb	60
-忒长了吧	tēi;xy,yx zhǎng;pd le;aa,vu ba;kb	60
-忒重了吧	tēi;xy,yx zhòng;pa,ql le;aa,vu ba;kb	60
 没收	méi;du shōu;wj,jw	236
 暴晒	pù;ou shài;ox	234
 大王	dài;ad wang;aa	226
@@ -2323,7 +2367,6 @@ sort: by_weight
 这也是	zhèi;zw yě;gg shì;op,ov	800
 这也算	zhèi;zw yě;gg suàn;vc	530
 这也太	zhèi;zw yě;gg tài;dd	510
-这也忒	zhèi;zw yě;gg tè;xy,yx	300
 这也行	zhèi;zw yě;gg xíng;xd,xi	360
 这也许	zhèi;zw yě;gg xǔ;yw	540
 这也要	zhèi;zw yě;gg yào;xn	390
@@ -4406,348 +4449,3 @@ sort: by_weight
 装给谁看	zhuāng;yv gěi;sh shéi;yv kàn;ou,uo	1
 准不准谁	zhǔn;dv bù;ad,ax zhǔn;dv shéi;yv	1
 略长一些	lüè;tg zhǎng;pd yì;aa xiē;ec	372
-为一名	wéi;dd yì;aa míng;xk	1956
-为一名	wèi;dd yì;aa míng;xk	1926
-两个八	liǎng;ad gè;ra,pa bā;pd	736
-两个白	liǎng;ad gè;ra,pa bái;pa,po	781
-两个百	liǎng;ad gè;ra,pa bǎi;ab	751
-两个貝	liǎng;ad gè;ra,pa bèi;ad,ob	1
-两个比	liǎng;ad gè;ra,pa bǐ;bb	948
-两个匕	liǎng;ad gè;ra,pa bǐ;pg	918
-两个秉	liǎng;ad gè;ra,pa bǐng;ha,pd	574
-两个不	liǎng;ad gè;ra,pa bù;ad,ax	1420
-两个倉	liǎng;ad gè;ra,pa cāng;rk	1
-两个昌	liǎng;ad gè;ra,pa chāng;oo	29
-两个巢	liǎng;ad gè;ra,pa cháo;ig	1
-两个屮	liǎng;ad gè;ra,pa chè;aa,ck	934
-两个車	liǎng;ad gè;ra,pa chē;aa	904
-两个臣	liǎng;ad gè;ra,pa chén;aa,ka	1
-两个齒	liǎng;ad gè;ra,pa chǐ;vk	1
-两个虫	liǎng;ad gè;ra,pa chóng;ad,vd	1
-两个巛	liǎng;ad gè;ra,pa chuān;aa,vv	457
-两个串	liǎng;ad gè;ra,pa chuàn;aa,vv	427
-两个朿	liǎng;ad gè;ra,pa cì;ad,mk	1446
-两个大	liǎng;ad gè;ra,pa dà;ad	1455
-两个歹	liǎng;ad gè;ra,pa dǎi;ad,ax	1
-两个呆	liǎng;ad gè;ra,pa dāi;km	1
-两个東	liǎng;ad gè;ra,pa dōng;ad,mo	686
-两个二	liǎng;ad gè;ra,pa èr;aa	758
-两个而	liǎng;ad gè;ra,pa ér;aa	728
-两个耳	liǎng;ad gè;ra,pa ěr;aa	698
-两个凡	liǎng;ad gè;ra,pa fán;dj,jd	1
-两个飞	liǎng;ad gè;ra,pa fēi;yd	1
-两个風	liǎng;ad gè;ra,pa fēng;ji	740
-两个夫	liǎng;ad gè;ra,pa fū;ad,er	1
-两个巿	liǎng;ad gè;ra,pa fú;aa,aj	1
-两个畐	liǎng;ad gè;ra,pa fú;at	1
-两个干	liǎng;ad gè;ra,pa gàn;aa	668
-两个戈	liǎng;ad gè;ra,pa gē;ad	1
-两个弓	liǎng;ad gè;ra,pa gōng;ag,vg	1
-两个古	liǎng;ad gè;ra,pa gǔ;uk	1
-两个瓜	liǎng;ad gè;ra,pa guā;pd	416
-两个果	liǎng;ad gè;ra,pa guǒ;ad,tm	754
-两个𢎘	liǎng;ad gè;ra,pa hàn;	1
-两个禾	liǎng;ad gè;ra,pa hé;pd,pm	1
-两个户	liǎng;ad gè;ra,pa hù;dp,du	1
-两个虎	liǎng;ad gè;ra,pa hǔ;hj	1
-两个火	liǎng;ad gè;ra,pa huǒ;dd	736
-两个彐	liǎng;ad gè;ra,pa jì;aa,vh,xt	601
-两个吉	liǎng;ad gè;ra,pa jí;ku,uk	571
-两个几	liǎng;ad gè;ra,pa jǐ;py	541
-两个旡	liǎng;ad gè;ra,pa jì;ag	511
-两个見	liǎng;ad gè;ra,pa jiàn;oe	164
-两个卪	liǎng;ad gè;ra,pa jié;ed	898
-两个巾	liǎng;ad gè;ra,pa jīn;aa	781
-两个金	liǎng;ad gè;ra,pa jīn;ra,pa	751
-两个斤	liǎng;ad gè;ra,pa jīn;pa	721
-两个井	liǎng;ad gè;ra,pa jǐng;aa,ep	1
-两个竟	liǎng;ad gè;ra,pa jìng;le	1
-两个竞	liǎng;ad gè;ra,pa jìng;lx	1
-两个九	liǎng;ad gè;ra,pa jiǔ;py	1
-两个句	liǎng;ad gè;ra,pa jù;kg	498
-两个口	liǎng;ad gè;ra,pa kǒu;aa	840
-两个来	liǎng;ad gè;ra,pa lái;am,wb	894
-两个來	liǎng;ad gè;ra,pa lái;ad,mc,mr	864
-两个老	liǎng;ad gè;ra,pa lǎo;bl,lb	1168
-两个力	liǎng;ad gè;ra,pa lì;gp	660
-两个立	liǎng;ad gè;ra,pa lì;da	630
-两个隶	liǎng;ad gè;ra,pa lì;ad,vd,vu,yd	600
-两个龍	liǎng;ad gè;ra,pa lóng;dg,lg	1
-两个龙	liǎng;ad gè;ra,pa lóng;ad	1
-两个马	liǎng;ad gè;ra,pa mǎ;aa,vh	435
-两个馬	liǎng;ad gè;ra,pa mǎ;ah	405
-两个毛	liǎng;ad gè;ra,pa máo;pg	1
-两个米	liǎng;ad gè;ra,pa mǐ;dd	560
-两个面	liǎng;ad gè;ra,pa miàn;aa	907
-两个明	liǎng;ad gè;ra,pa míng;oo	1
-两个牟	liǎng;ad gè;ra,pa móu;sn	1
-两个母	liǎng;ad gè;ra,pa mǔ;vd,ad	1
-两个木	liǎng;ad gè;ra,pa mù;ad	1
-两个目	liǎng;ad gè;ra,pa mù;aa	1
-两个男	liǎng;ad gè;ra,pa nán;tl	1334
-两个𡥦	liǎng;ad gè;ra,pa nǐ;zz	691
-两个廿	liǎng;ad gè;ra,pa niàn;aa,ck	1110
-两个卄	liǎng;ad gè;ra,pa niàn;aa,ck	1080
-两个鸟	liǎng;ad gè;ra,pa niǎo;na,pa	1
-两个牛	liǎng;ad gè;ra,pa niú;pa	650
-两个女	liǎng;ad gè;ra,pa nǚ;aa,vh	1542
-两个𠂢	liǎng;ad gè;ra,pa pài;pp	696
-两个片	liǎng;ad gè;ra,pa piàn;pa,pv	1
-两个启	liǎng;ad gè;ra,pa qǐ;hk,kh	502
-两个桼	liǎng;ad gè;ra,pa qī;mu	472
-两个奇	liǎng;ad gè;ra,pa qí;dk	442
-两个乞	liǎng;ad gè;ra,pa qǐ;py	412
-两个欠	liǎng;ad gè;ra,pa qiàn;dr	606
-两个僉	liǎng;ad gè;ra,pa qiān;rc	576
-两个區	liǎng;ad gè;ra,pa qū;kp	979
-两个犬	liǎng;ad gè;ra,pa quǎn;dd,ad	660
-两个夋	liǎng;ad gè;ra,pa qūn;sw,wb	817
-两个人	liǎng;ad gè;ra,pa rén;pd	52094
-两个日	liǎng;ad gè;ra,pa rì;aa,or	817
-两个入	liǎng;ad gè;ra,pa rù;pd	1
-两个卅	liǎng;ad gè;ra,pa sà;aa,ia	1
-两个山	liǎng;ad gè;ra,pa shān;aa	655
-两个善	liǎng;ad gè;ra,pa shàn;yk,ka,kq	625
-两个舌	liǎng;ad gè;ra,pa shé;kq,qk	1
-两个申	liǎng;ad gè;ra,pa shēn;aa,oa	583
-两个生	liǎng;ad gè;ra,pa shēng;na	202
-两个尸	liǎng;ad gè;ra,pa shī;ap	804
-两个石	liǎng;ad gè;ra,pa shí;pk,kp	774
-两个示	liǎng;ad gè;ra,pa shì;ex,ad	744
-两个豕	liǎng;ad gè;ra,pa shǐ;ad,ui	714
-两个手	liǎng;ad gè;ra,pa shǒu;pa,ub	1074
-两个束	liǎng;ad gè;ra,pa shù;ad,mk	1200
-两个水	liǎng;ad gè;ra,pa shuǐ;ad,uv	826
-两个厶	liǎng;ad gè;ra,pa sī;ad,si,vd	718
-两个田	liǎng;ad gè;ra,pa tián;aa	840
-两个天	liǎng;ad gè;ra,pa tiān;ad	810
-两个土	liǎng;ad gè;ra,pa tǔ;aa	844
-两个罒	liǎng;ad gè;ra,pa wǎng;aa,si	727
-两个王	liǎng;ad gè;ra,pa wáng;aa	697
-两个兀	liǎng;ad gè;ra,pa wù;ae	812
-两个㐅	liǎng;ad gè;ra,pa wǔ;pd	782
-两个夕	liǎng;ad gè;ra,pa xī;pd	1
-两个习	liǎng;ad gè;ra,pa xí;ga	1
-两个昔	liǎng;ad gè;ra,pa xī;co,oc	1
-两个喜	liǎng;ad gè;ra,pa xǐ;uk	1
-两个㔾	liǎng;ad gè;ra,pa xiān;aa	682
-两个先	liǎng;ad gè;ra,pa xiān;ne,en	652
-两个香	liǎng;ad gè;ra,pa xiāng;ho	466
-两个享	liǎng;ad gè;ra,pa xiǎng;wz,zk	436
-两个心	liǎng;ad gè;ra,pa xīn;dd	740
-两个辛	liǎng;ad gè;ra,pa xīn;lu	710
-两个兄	liǎng;ad gè;ra,pa xiōng;ke	1
-两个玄	liǎng;ad gè;ra,pa xuán;wy	547
-两个牙	liǎng;ad gè;ra,pa yá;ap	534
-两个言	liǎng;ad gè;ra,pa yán;da,dk,wk	812
-两个炎	liǎng;ad gè;ra,pa yán;hh	782
-两个羊	liǎng;ad gè;ra,pa yáng;da	758
-两个幺	liǎng;ad gè;ra,pa yāo;ad,as,vd,vs	1
-两个堯	liǎng;ad gè;ra,pa yáo;tw,wy	1
-两个一	liǎng;ad gè;ra,pa yī;aa	350
-两个乂	liǎng;ad gè;ra,pa yì;pd,yi	320
-两个乙	liǎng;ad gè;ra,pa yǐ;vv	290
-两个亦	liǎng;ad gè;ra,pa yì;wb	260
-两个易	liǎng;ad gè;ra,pa yì;ow	230
-两个㣇	liǎng;ad gè;ra,pa yì;jj,jx	200
-两个邑	liǎng;ad gè;ra,pa yì;kb	170
-两个音	liǎng;ad gè;ra,pa yīn;lo	902
-两个尹	liǎng;ad gè;ra,pa yǐn;ap,vp	872
-两个永	liǎng;ad gè;ra,pa yǒng;dd	1
-两个又	liǎng;ad gè;ra,pa yòu;vd,ad	673
-两个魚	liǎng;ad gè;ra,pa yú;dh	601
-两个余	liǎng;ad gè;ra,pa yú;rb	571
-两个予	liǎng;ad gè;ra,pa yǔ;sa,aa	541
-两个禺	liǎng;ad gè;ra,pa yú;ad,od	511
-两个曰	liǎng;ad gè;ra,pa yuē;aa	18817
-两个真	liǎng;ad gè;ra,pa zhēn;uj	808
-两个止	liǎng;ad gè;ra,pa zhǐ;aa	709
-两个支	liǎng;ad gè;ra,pa zhī;uy	679
-两个隻	liǎng;ad gè;ra,pa zhī;vy,yv	649
-两个至	liǎng;ad gè;ra,pa zhì;tv,vt	619
-两个隹	liǎng;ad gè;ra,pa zhuī;pa,rv	1
-两个子	liǎng;ad gè;ra,pa zi;aa,vh	12734
-两个走	liǎng;ad gè;ra,pa zǒu;tv	632
-两个足	liǎng;ad gè;ra,pa zú;kv	920
-两个左	liǎng;ad gè;ra,pa zuǒ;gu,ug	1
-买了布	mǎi;at,vt le;aa,vu bù;ju,uj	552
-那是蝉	nà;el,ef shì;op,ov chán;id	1
-跑了兔	pǎo;zb le;aa,vu tù;dd	1
-青葡萄	qīng;of,fo pú;cp táo;cf,ct	462
-认真学	rèn;yr zhēn;uj xué;zb,dz	1684
-如雾里	rú;nk wù;yw lǐ;aa,tt	1
-软舌头	ruǎn;iq shé;kq,qk tou;dd	1
-三个白	sān;aa gè;ra,pa bái;pa,po	592
-三个百	sān;aa gè;ra,pa bǎi;ab	562
-三个宝	sān;aa gè;ra,pa bǎo;by	718
-三个贝	sān;aa gè;ra,pa bèi;ad,kr	1
-三个屮	sān;aa gè;ra,pa chè;aa,ck	704
-三个車	sān;aa gè;ra,pa chē;aa	674
-三个虫	sān;aa gè;ra,pa chóng;ad,vd	1
-三个䖝	sān;aa gè;ra,pa chóng;pi	1
-三个朿	sān;aa gè;ra,pa cì;ad,mk	453
-三个大	sān;aa gè;ra,pa dà;ad	1177
-三个刀	sān;aa gè;ra,pa dāo;gp,pg	1
-三个動	sān;aa gè;ra,pa dòng;lv	570
-三个斗	sān;aa gè;ra,pa dòu;du	1020
-三个耳	sān;aa gè;ra,pa ěr;aa	556
-三个方	sān;aa gè;ra,pa fāng;dw	1
-三个飛	sān;aa gè;ra,pa fēi;ff,yd	1
-三个風	sān;aa gè;ra,pa fēng;ji	1
-三个盖	sān;aa gè;ra,pa gài;my,ym	1
-三个个	sān;aa gè;ra,pa gè;ra,pa	628
-三个弓	sān;aa gè;ra,pa gōng;ag,vg	376
-三个瓜	sān;aa gè;ra,pa guā;pd	1
-三个光	sān;aa gè;ra,pa guāng;ea,xw	1
-三个果	sān;aa gè;ra,pa guǒ;ad,tm	1
-三个寒	sān;aa gè;ra,pa hán;bd	1
-三个户	sān;aa gè;ra,pa hù;dp,du	416
-三个火	sān;aa gè;ra,pa huǒ;dd	1
-三个吉	sān;aa gè;ra,pa jí;ku,uk	1
-三个甲	sān;aa gè;ra,pa jiǎ;aa,oa	624
-三个加	sān;aa gè;ra,pa jiā;lk,kl	594
-三个介	sān;aa gè;ra,pa jiè;ra,rd	1
-三个金	sān;aa gè;ra,pa jīn;ra,pa	646
-三个九	sān;aa gè;ra,pa jiǔ;py	1
-三个可	sān;aa gè;ra,pa kě;dk	912
-三个客	sān;aa gè;ra,pa kè;bg	882
-三个空	sān;aa gè;ra,pa kōng;xg,bg	650
-三个口	sān;aa gè;ra,pa kǒu;aa	664
-三个老	sān;aa gè;ra,pa lǎo;bl,lb	835
-三个了	sān;aa gè;ra,pa le;aa,vu	786
-三个雷	sān;aa gè;ra,pa léi;yt	0
-三个立	sān;aa gè;ra,pa lì;da	0
-三个林	sān;aa gè;ra,pa lín;mm	1
-三个龍	sān;aa gè;ra,pa lóng;dg,lg	1
-三个鹿	sān;aa gè;ra,pa lù;gb,lb	588
-三个圥	sān;aa gè;ra,pa lù;te,uw	558
-三个马	sān;aa gè;ra,pa mǎ;aa,vh	538
-三个亇	sān;aa gè;ra,pa ma;da,ra	508
-三个毛	sān;aa gè;ra,pa máo;pg	1
-三个門	sān;aa gè;ra,pa mén;aa,vh,xa	673
-三个米	sān;aa gè;ra,pa mǐ;dd	1
-三个面	sān;aa gè;ra,pa miàn;aa	704
-三个木	sān;aa gè;ra,pa mù;ad	1
-三个目	sān;aa gè;ra,pa mù;aa	1
-三个男	sān;aa gè;ra,pa nán;tl	1051
-三个鳥	sān;aa gè;ra,pa niǎo;ph	1
-三个鸟	sān;aa gè;ra,pa niǎo;na,pa	1
-三个㖖	sān;aa gè;ra,pa niè;kx	1
-三个牛	sān;aa gè;ra,pa niú;pa	1
-三个女	sān;aa gè;ra,pa nǚ;aa,vh	1244
-三个丿	sān;aa gè;ra,pa piě;px	1
-三个七	sān;aa gè;ra,pa qī;ag	1
-三个企	sān;aa gè;ra,pa qǐ;rv	1
-三个欠	sān;aa gè;ra,pa qiàn;dr	1
-三个千	sān;aa gè;ra,pa qiān;pa	1
-三个羗	sān;aa gè;ra,pa qiāng;qs,ys	1
-三个秦	sān;aa gè;ra,pa qín;hf,fh	1
-三个去	sān;aa gè;ra,pa qù;ts	902
-三个泉	sān;aa gè;ra,pa quán;ub,bu	458
-三个犬	sān;aa gè;ra,pa quǎn;dd,ad	428
-三个全	sān;aa gè;ra,pa quán;rw	398
-三个𡿨	sān;aa gè;ra,pa quǎn;	368
-三个人	sān;aa gè;ra,pa rén;pd	13095
-三个日	sān;aa gè;ra,pa rì;aa,or	601
-三个若	sān;aa gè;ra,pa ruò;cy	1
-三个山	sān;aa gè;ra,pa shān;aa	466
-三个少	sān;aa gè;ra,pa shǎo;xp	1
-三个舌	sān;aa gè;ra,pa shé;kq,qk	1
-三个舍	sān;aa gè;ra,pa shě;ru	1
-三个申	sān;aa gè;ra,pa shēn;aa,oa	1
-三个生	sān;aa gè;ra,pa shēng;na	76
-三个市	sān;aa gè;ra,pa shì;wj	568
-三个十	sān;aa gè;ra,pa shí;aa	538
-三个士	sān;aa gè;ra,pa shì;aa	508
-三个石	sān;aa gè;ra,pa shí;pk,kp	478
-三个手	sān;aa gè;ra,pa shǒu;pa,ub	1
-三个束	sān;aa gè;ra,pa shù;ad,mk	948
-三个水	sān;aa gè;ra,pa shuǐ;ad,uv	1
-三个朔	sān;aa gè;ra,pa shuò;on	1
-三个厶	sān;aa gè;ra,pa sī;ad,si,vd	606
-三个太	sān;aa gè;ra,pa tài;dd	1
-三个田	sān;aa gè;ra,pa tián;aa	290
-三个天	sān;aa gè;ra,pa tiān;ad	260
-三个𠧪	sān;aa gè;ra,pa tiáo;br	1
-三个土	sān;aa gè;ra,pa tǔ;aa	1
-三个兔	sān;aa gè;ra,pa tù;dd	1
-三个妥	sān;aa gè;ra,pa tuǒ;vn	1
-三个罒	sān;aa gè;ra,pa wǎng;aa,si	601
-三个文	sān;aa gè;ra,pa wén;wi,dd	1
-三个夏	sān;aa gè;ra,pa xià;wz,aw	1
-三个㔾	sān;aa gè;ra,pa xiān;aa	1
-三个県	sān;aa gè;ra,pa xiàn;ox	1
-三个香	sān;aa gè;ra,pa xiāng;ho	380
-三个心	sān;aa gè;ra,pa xīn;dd	799
-三个興	sān;aa gè;ra,pa xìng;ba,jb,tb	1
-三个言	sān;aa gè;ra,pa yán;da,dk,wk	457
-三个羊	sān;aa gè;ra,pa yáng;da	1
-三个頁	sān;aa gè;ra,pa yè;ab	1
-三个也	sān;aa gè;ra,pa yě;gg	1
-三个宜	sān;aa gè;ra,pa yí;bq	48
-三个因	sān;aa gè;ra,pa yīn;kd	1
-三个用	sān;aa gè;ra,pa yòng;kf	1
-三个又	sān;aa gè;ra,pa yòu;vd,ad	1
-三个魚	sān;aa gè;ra,pa yú;dh	1
-三个玉	sān;aa gè;ra,pa yù;ad,wd	1
-三个原	sān;aa gè;ra,pa yuán;ix	606
-三个厡	sān;aa gè;ra,pa yuán;iq	576
-三个雲	sān;aa gè;ra,pa yún;yy	1
-三个爪	sān;aa gè;ra,pa zhǎo;pd	1
-三个止	sān;aa gè;ra,pa zhǐ;aa	664
-三个直	sān;aa gè;ra,pa zhí;uq,aa	634
-三个𠙽	sān;aa gè;ra,pa zhì;ku	604
-三个𦉼	sān;aa gè;ra,pa zhì;	574
-四个曰	sì;aa,ke gè;ra,pa yuē;aa	4614
-四个日	sì;aa,ke gè;ra,pa rì;aa,or	1
-三个𣥚	sān;aa gè;ra,pa zhì;	544
-三个至	sān;aa gè;ra,pa zhì;tv,vt	514
-三个丶	sān;aa gè;ra,pa zhǔ;dd,dm	1105
-三个竹	sān;aa gè;ra,pa zhú;gg	1075
-三个隹	sān;aa gè;ra,pa zhuī;pa,rv	1
-三个子	sān;aa gè;ra,pa zi;aa,vh	5659
-三个足	sān;aa gè;ra,pa zú;kv	799
-十和四	shí;aa hé;hk sì;aa,ke	1
-十是十	shí;aa shì;op,ov shí;aa	569
-史肖石	shǐ;ki,ad xiào;ox,xo shí;pk,kp	406
-石小四	shí;pk,kp xiǎo;ad sì;aa,ke	1
-手指头	shǒu;pa,ub zhǐ;fv tou;dd	2309
-四个匕	sì;aa,ke gè;ra,pa bǐ;pg	1
-四个屮	sì;aa,ke gè;ra,pa chè;aa,ck	715
-四个車	sì;aa,ke gè;ra,pa chē;aa	745
-四个春	sì;aa,ke gè;ra,pa chūn;of,fo	1
-四个朿	sì;aa,ke gè;ra,pa cì;ad,mk	637
-四个風	sì;aa,ke gè;ra,pa fēng;ji	1
-四个工	sì;aa,ke gè;ra,pa gōng;aa	1
-四个果	sì;aa,ke gè;ra,pa guǒ;ad,tm	1
-四个火	sì;aa,ke gè;ra,pa huǒ;dd	1
-四个甲	sì;aa,ke gè;ra,pa jiǎ;aa,oa	1
-四个金	sì;aa,ke gè;ra,pa jīn;ra,pa	1
-四个口	sì;aa,ke gè;ra,pa kǒu;aa	583
-四个困	sì;aa,ke gè;ra,pa kùn;km	1
-四个老	sì;aa,ke gè;ra,pa lǎo;bl,lb	1
-四个雷	sì;aa,ke gè;ra,pa léi;yt	0
-四个林	sì;aa,ke gè;ra,pa lín;mm	1
-四个龍	sì;aa,ke gè;ra,pa lóng;dg,lg	1
-四个門	sì;aa,ke gè;ra,pa mén;aa,vh,xa	588
-四个牛	sì;aa,ke gè;ra,pa niú;pa	1
-四个且	sì;aa,ke gè;ra,pa qiě;aa	1
-四个囚	sì;aa,ke gè;ra,pa qiú;kr	610
-四个泉	sì;aa,ke gè;ra,pa quán;ub,bu	1082
-四个日	sì;aa,ke gè;ra,pa rì;aa,or	1
-四个石	sì;aa,ke gè;ra,pa shí;pk,kp	520
-四个水	sì;aa,ke gè;ra,pa shuǐ;ad,uv	1
-四个厶	sì;aa,ke gè;ra,pa sī;ad,si,vd	552
-四个天	sì;aa,ke gè;ra,pa tiān;ad	1
-四个田	sì;aa,ke gè;ra,pa tián;aa	1
-四个土	sì;aa,ke gè;ra,pa tǔ;aa	1
-四个先	sì;aa,ke gè;ra,pa xiān;ne,en	1
-四个小	sì;aa,ke gè;ra,pa xiǎo;ad	1280
-四个興	sì;aa,ke gè;ra,pa xìng;ba,jb,tb	1
-四个言	sì;aa,ke gè;ra,pa yán;da,dk,wk	1
-四个乂	sì;aa,ke gè;ra,pa yì;pd,yi	73
-四个又	sì;aa,ke gè;ra,pa yòu;vd,ad	628
-四个魚	sì;aa,ke gè;ra,pa yú;dh	1
-四个月	sì;aa,ke gè;ra,pa yuè;oy,pa	4584
-四个雲	sì;aa,ke gè;ra,pa yún;yy	1
-四个竹	sì;aa,ke gè;ra,pa zhú;gg	894
