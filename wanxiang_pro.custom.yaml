@@ -74,7 +74,6 @@ patch:
   super_comment/candidate_length: 2
   super_comment/cand_type/+:
     sentence: "∞"
-    predict: "›"
 
   # 超级提示模块：仅覆盖禁用列表为全开，其余（tips_key: comma、files 等）自动继承主方案
   super_tips/disabled_types: []
