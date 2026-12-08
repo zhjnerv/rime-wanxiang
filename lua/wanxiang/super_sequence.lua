@@ -613,16 +613,11 @@ local function process_adjustment(context)
     curr_state.selected_phrase = candidate and candidate.text or nil
     context:refresh_non_confirmed_composition()
 
-    if curr_state.highlight_index and curr_state.highlight_index >=0 then
-        if context.highlight then
-            pcall(function() context:highlight(curr_state.highlight_index) end)
-        end
-        if not context.composition:empty() then
-            local segment = context.composition:back()
-            if segment then
-                segment.selected_index = curr_state.highlight_index
-            end
-        end
+    if context.highlight
+        and curr_state.highlight_index
+        and curr_state.highlight_index >= 0
+    then
+        context:highlight(curr_state.highlight_index)
     end
 end
 
@@ -649,7 +644,6 @@ function P.func(key_event, env)
         return wanxiang.RIME_PROCESS_RESULTS.kNoop
     end
 
-    -- 忽略单独按下或释放 Ctrl 键，避免破坏当前已选中的候选高亮焦点
     if is_ctrl_key then
         return wanxiang.RIME_PROCESS_RESULTS.kNoop
     end
