@@ -47,7 +47,7 @@ patch:
   translator/packs/+:
     - userzhj
 
-  # 用户词典设置：关闭上下文预测，开启长词组补全推荐
+  # 用户词典设置：关闭原生 contextual_suggestions，开启长词组补全，user_predict 由状态面板独立控制
   user_dict_set/contextual_suggestions: false
   user_dict_set/enable_completion: true
 
