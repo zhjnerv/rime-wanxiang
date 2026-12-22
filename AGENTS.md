@@ -388,9 +388,8 @@ git config remote.upstream.tagOpt --no-tags
 * 本地保留区包括 `userzhj.dict.yaml`、明确的个人小词库、`*.custom.yaml`、`weasel_*.yaml`、`lua/custom_en_punct.lua` 以及有记录的 Lua 本地补丁；对这些文件先比较上游变化，再保留或重放补丁。同步前按“上游资产 / 本地资产 / 上游文件上的本地补丁”分类，不再仅按文件大小决定处理方式。
 * `blob:none` partial clone 下处理大词库时，避免用 `git cat-file` 或 `git ls-tree -l` 批量触发按需下载；优先按单个 blob 定点 `git fetch`，必要时使用带超时、重试和临时文件的直链下载，校验通过后再写入工作区。
 * 标准顺序：建立回退分支 → 获取并锁定上游提交 → 生成 `git diff -M --name-status` 清单 → 直接恢复上游资产并重放本地补丁 → 做 hash、格式、`git diff --check`、Lua/部署验证 → 提交、部署成功后推送。
-* `lua/wanxiang/super_sequence.lua` 采用「上游版 + 重放本地 Ctrl 补丁」：补丁 = `git diff 1751614 80c32a8 -- lua/wanxiang/super_sequence.lua`（用 cmd 重定向落盘再 `git apply`，PowerShell 管道会改换行导致失败）。
-* **重放 Ctrl 补丁后必须做 Lua 语法检查**（`luac -p` 或人工核对 `and` 两侧空格）——该补丁曾因 `highlight_indexand` 少空格导致输入法整体无法出中文候选。
-* `lua/wanxiang/custom_phrase.lua` 采用「上游版 + 本地脚本翻译器类型补丁」：两处取翻译器改用 `Component.ScriptTranslator(env.engine, <namespace>, "script_translator")`。`disconnect()` 只定义在 `ScriptTranslator`/`TableTranslator` 上（见 [lua/wanxiang/librime.lua](lua/wanxiang/librime.lua)）；本机 Weasel 0.17.4 自带的 librime-lua 早于 librime-lua #399（2025-06-28 才让 `Component.Translator` 转发到 `ScriptTranslator`），不补丁会在每次引擎重建时刷出 `LuaFilter::~LuaFilter of *wanxiang.custom_phrase ... (method 'disconnect')`。重放后需做 Lua 语法检查，并确认部署/重载日志中该报错为 0。
+* [lua/wanxiang/super_sequence.lua](lua/wanxiang/super_sequence.lua) 已不再携带本地 Ctrl 补丁。万象上游 17.10.3 已重写排序与高亮流程，并移除 Ctrl 标记功能；不要再重放旧的 `1751614..80c32a8` Ctrl 补丁，否则会把已移除的交互和旧高亮问题带回来。
+* [lua/wanxiang/custom_phrase.lua](lua/wanxiang/custom_phrase.lua) 的旧 `Component.ScriptTranslator` 类型补丁已在 18.2.0 退役。当前上游使用 `Component.Translator`，并在 `fini()` 前检查 `disconnect` 是否存在且用 `pcall` 保护；Weasel 0.18.0 附带的 librime 1.18.0 也已包含 librime-lua #399。不要重新加入本地翻译器类型补丁；部署后核对日志中 `disconnect` 报错为 0。
 * `lua/custom_en_punct.lua` 为本地保留文件（上游已删但本地配置仍在引用），不得随上游清理删除。
 
 ## Python and Shell Rules
